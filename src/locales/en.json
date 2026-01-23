@@ -1,0 +1,80 @@
+{
+    "header": {
+        "home": "Home",
+        "about": "About",
+        "locations": "Branches",
+        "gallery": "Gallery",
+        "contact": "Contact",
+        "join": "Join Now"
+    },
+    "hero": {
+        "title": "Karam Gaber Academy",
+        "slogan": "#Train_Differently",
+        "cta_join": "Join Now",
+        "cta_programs": "View Programs"
+    },
+    "about": {
+        "title": "About The Academy",
+        "description": "We provide professional training with certified coaches and modern equipment to help you achieve your goals.",
+        "features": {
+            "training": "Professional Training",
+            "coaches": "Certified Coaches",
+            "equipment": "Modern Equipment",
+            "plans": "Customized Plans"
+        }
+    },
+    "locations": {
+        "title": "Our Branches",
+        "mansheya": "El Mansheya Branch",
+        "azarita": "Al Azarita Branch",
+        "sidi_gaber": {
+            "name": "Sidi Gaber Branch",
+            "badge": "Main Branch",
+            "description": "The largest sports academy in Alexandria covering 2000m². A fully integrated facility for all your fitness needs."
+        }
+    },
+    "programs": {
+        "title": "Our Programs",
+        "mma": "MMA",
+        "kickboxing": "Kickboxing",
+        "wrestling": "Wrestling",
+        "fitness": "Fitness & Conditioning",
+        "boxing": "Boxing",
+        "judo": "Judo",
+        "karate": "Karate",
+        "crossfit": "CrossFit",
+        "yoga": "Yoga & Flexibility",
+        "description": "World-class training programs designed for all levels."
+    },
+    "gallery": {
+        "title": "Academy Gallery",
+        "tabs": {
+            "all": "All",
+            "team": "Our Team",
+            "workout": "Workouts",
+            "inspiration": "Before & After"
+        }
+    },
+    "socialBanner": {
+        "title": "Join Our Community!",
+        "description": "Follow us on Facebook for daily updates, training tips, and success stories",
+        "button": "Follow Us on Facebook"
+    },
+    "footer": {
+        "about": "Karam Gaber Academy",
+        "description": "Train different, perform better.",
+        "links": {
+            "title": "Quick Links",
+            "home": "Home",
+            "about": "About Us",
+            "locations": "Our Branches",
+            "gallery": "Gallery"
+        },
+        "contact": {
+            "title": "Contact Us",
+            "phone": "+20 123 456 789",
+            "email": "info@karamgaber.com"
+        },
+        "copyright": "© 2026 Karam Gaber Academy. All rights reserved."
+    }
+}
